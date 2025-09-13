@@ -1,0 +1,11 @@
+{
+    "filename": "apple_84.jpg",
+    "quarantine_timestamp_utc": "2025-09-13T01:34:09.487632",
+    "failure_stage": "Detection",
+    "failure_reason": "authenticity_rejection: Failed 'adaptive_ela' check.",
+    "details": {
+        "status": "FAIL",
+        "ela_score": 12.46,
+        "dynamic_threshold": 8.0
+    }
+}

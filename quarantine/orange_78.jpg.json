@@ -1,0 +1,11 @@
+{
+    "filename": "orange_78.jpg",
+    "quarantine_timestamp_utc": "2025-09-13T01:34:10.004073",
+    "failure_stage": "Detection",
+    "failure_reason": "authenticity_rejection: Failed 'adaptive_ela' check.",
+    "details": {
+        "status": "FAIL",
+        "ela_score": 11.46,
+        "dynamic_threshold": 8.0
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "filename": "banana_93.jpg",
+    "quarantine_timestamp_utc": "2025-09-13T01:34:07.626548",
+    "failure_stage": "Intra-batch duplicate",
+    "details": {
+        "image_1": "banana_92.jpg",
+        "image_2": "banana_93.jpg",
+        "match_count": 61,
+        "reason": "High scene similarity detected with 61 feature matches."
+    }
+}

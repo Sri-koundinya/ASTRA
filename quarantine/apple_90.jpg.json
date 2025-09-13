@@ -1,0 +1,11 @@
+{
+    "filename": "apple_90.jpg",
+    "quarantine_timestamp_utc": "2025-09-13T01:34:02.203461",
+    "failure_stage": "Intra-batch duplicate",
+    "details": {
+        "image_1": "apple_77.jpg",
+        "image_2": "apple_90.jpg",
+        "match_count": 53,
+        "reason": "High scene similarity detected with 53 feature matches."
+    }
+}
